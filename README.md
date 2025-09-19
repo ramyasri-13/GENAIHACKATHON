@@ -1,0 +1,2 @@
+# GENAIHACKATHON
+AI-Powered Marketplace Assistant for Local Artisans.
